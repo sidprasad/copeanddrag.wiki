@@ -29,3 +29,15 @@ constraints:
 
 **TODO: Add diagram**
 
+
+## Grouping Constraints
+Grouping constraints specify that atoms related by a sig field should be grouped together. Groups can be created based on either the range (default) or domain of the sig field. A grouping constraint replaces the individual edges between the group source and target atoms with a single edge, and places grouped atoms within a bounding box. **Groups cannot intersect unless one is entirely subsumed by another.**
+
+```
+constraints:
+    - group:
+        field: animals
+        target: domain
+```
+
+**FILL DIAGRAM**
