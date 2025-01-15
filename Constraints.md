@@ -11,6 +11,8 @@ constraints:
           field: left
           direction: clockwise
 ```
+<img width="316" alt="asv_state1" src="https://github.com/user-attachments/assets/87824390-14a4-4c17-95aa-3f64b75917c2" />
+<img width="521" alt="cnd_state1" src="https://github.com/user-attachments/assets/e196c056-8400-4891-a8b5-80a43dca5d5e" />
 
 **TODO: Add diagram**
 
