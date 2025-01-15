@@ -42,8 +42,8 @@ The constraint above, turns the first graph into the second.
 
 
 <div style="display: flex; gap: 10px;">
-<img width="611" alt="sterling" src="https://github.com/user-attachments/assets/18572e78-d697-4fe8-9afe-2b27fe1ce54f" width="300"/>
-<img width="787" alt="cnd" src="https://github.com/user-attachments/assets/c998993f-895f-4279-b4cc-b30810a4b5f7" width="300"/>
+<img alt="sterling" src="https://github.com/user-attachments/assets/18572e78-d697-4fe8-9afe-2b27fe1ce54f" width="300"/>
+<img alt="cnd" src="https://github.com/user-attachments/assets/c998993f-895f-4279-b4cc-b30810a4b5f7" width="300"/>
 </div>
 
 ## Grouping Constraints
@@ -56,4 +56,10 @@ constraints:
         target: domain
 ```
 
-**FILL DIAGRAM**
+The constraint above, turns the first graph into the second.
+<div style="display: flex; gap: 10px;">
+<img width="300" alt="sterling_inst5" src="https://github.com/user-attachments/assets/8fd5aca1-ca1b-4b25-813c-f7c0c7c54d30" />
+<img width="300" alt="cnd_inst5" src="https://github.com/user-attachments/assets/b29d5f46-8764-4489-be6d-6fcf86159579" />
+
+</div>
+
