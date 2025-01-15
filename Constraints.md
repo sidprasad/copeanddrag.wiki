@@ -16,9 +16,12 @@ constraints:
 The constraint above, turns the first graph into the second.
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://github.com/user-attachments/assets/87824390-14a4-4c17-95aa-3f64b75917c2" alt="asv_state1" style="height: 250px; max-height: 250px;" />
-  <img src="https://github.com/user-attachments/assets/e196c056-8400-4891-a8b5-80a43dca5d5e" alt="cnd_state1" style="width: 250px; max-height: 250px;" />
+  <img src="https://github.com/user-attachments/assets/87824390-14a4-4c17-95aa-3f64b75917c2" alt="asv_state1" height="300" />
+  <img src="https://github.com/user-attachments/assets/e196c056-8400-4891-a8b5-80a43dca5d5e" alt="cnd_state1" width="300" />
 </div>
+
+
+***
 
 
 
@@ -35,8 +38,13 @@ constraints:
         directions: [below, right]
 ```
 
-**TODO: Add diagram**
+The constraint above, turns the first graph into the second.
 
+
+<div style="display: flex; gap: 10px;">
+<img width="611" alt="sterling" src="https://github.com/user-attachments/assets/18572e78-d697-4fe8-9afe-2b27fe1ce54f" width="300"/>
+<img width="787" alt="cnd" src="https://github.com/user-attachments/assets/c998993f-895f-4279-b4cc-b30810a4b5f7" width="300"/>
+</div>
 
 ## Grouping Constraints
 Grouping constraints specify that atoms related by a sig field should be grouped together. Groups can be created based on either the range (default) or domain of the sig field. A grouping constraint replaces the individual edges between the group source and target atoms with a single edge, and places grouped atoms within a bounding box. **Groups cannot intersect unless one is entirely subsumed by another.**
