@@ -16,9 +16,10 @@ constraints:
 The constraint above, turns the first graph into the second.
 
 <div style="display: flex; gap: 10px;">
-  <img src="https://github.com/user-attachments/assets/87824390-14a4-4c17-95aa-3f64b75917c2" alt="asv_state1" width="250" />
-  <img src="https://github.com/user-attachments/assets/e196c056-8400-4891-a8b5-80a43dca5d5e" alt="cnd_state1" width="250" />
+  <img src="https://github.com/user-attachments/assets/87824390-14a4-4c17-95aa-3f64b75917c2" alt="asv_state1" style="max-width: 250px; max-height: 250px;" />
+  <img src="https://github.com/user-attachments/assets/e196c056-8400-4891-a8b5-80a43dca5d5e" alt="cnd_state1" style="max-width: 250px; max-height: 250px;" />
 </div>
+
 
 
 
