@@ -1,9 +1,10 @@
 
 
-## Relative Positioning: Cyclic and Orientation Constraints
+## Relative Positioning
 Cyclic and Orientation constraints are used to specify the relative positioning of diagram elements.
 
 **Cyclic constraints** lay out atoms related by a sig field along the perimeter of a notional circle, suggesting they form a shape. If a field doesn’t define a complete cycle, each connected subset is arranged on the circle’s perimeter based on a depth-first exploration of the field. Atoms in the relation can be positioned either clockwise (the default) or counterclockwise.
+
 
 ```
 constraints:
@@ -11,10 +12,14 @@ constraints:
           field: left
           direction: clockwise
 ```
-<img width="316" alt="asv_state1" src="https://github.com/user-attachments/assets/87824390-14a4-4c17-95aa-3f64b75917c2" />
-<img width="521" alt="cnd_state1" src="https://github.com/user-attachments/assets/e196c056-8400-4891-a8b5-80a43dca5d5e" />
 
-**TODO: Add diagram**
+The constraint above, turns the first graph into the second.
+
+<div style="display: flex; gap: 10px;">
+  <img src="https://github.com/user-attachments/assets/87824390-14a4-4c17-95aa-3f64b75917c2" alt="asv_state1" width="250" />
+  <img src="https://github.com/user-attachments/assets/e196c056-8400-4891-a8b5-80a43dca5d5e" alt="cnd_state1" width="250" />
+</div>
+
 
 
 **Orientation** constraints specify the placement of atoms in a diagram instance relative to one another. These constraints can be applied between sig types (e.g., all atoms of type A must be to the left of those of type B) or along sig fields (e.g., atoms related by the child field must be placed downward).
