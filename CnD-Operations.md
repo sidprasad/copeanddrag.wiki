@@ -1,4 +1,8 @@
 
+# Constraints
+
+
+
 
 ## Relative Positioning
 Cyclic and Orientation constraints are used to specify the relative positioning of diagram elements.
@@ -61,5 +65,58 @@ The constraint above, turns the first graph into the second.
 <img width="300" alt="sterling_inst5" src="https://github.com/user-attachments/assets/8fd5aca1-ca1b-4b25-813c-f7c0c7c54d30" />
 <img width="300" alt="cnd_inst5" src="https://github.com/user-attachments/assets/b29d5f46-8764-4489-be6d-6fcf86159579" />
 
-</div>
+
+# Directives
+
+Directives help set out the [FILL...].
+
+
+
+
+### Relation to attribute (`attributeFields`)
+
+These replace graph edges representing a relation with attribute fields within the source node of the edge. This is analagous to attributes in Sterling themes.
+```
+Fill example here
+```
+
+
+
+**Color** : Allows specific hex-colors to be associated with `sigs`.
+
+
+```
+directives:
+    - color:
+        sig: Apple
+        value: "red"
+
+
+```
+By default, we assign every `sig` a random color, that is respected by all atoms of that type.
+
+
+- `projections` : These allow projections over atoms of a certain type. This is currently the *only* information hiding aspect of these diagrams.
+```
+    "projections" : [
+        {
+            "sigName": "RCA"
+        }
+    ]
+```
+
+
+### Flags
+
+We also support some basic layout settings that act upon atoms of specific `sig` types.
+
+  - `hideDisconnected`: If true, hide all atoms in the graph that are not referenced by a relation.
+  - `hideDisconnectedBuiltIns`: If true, hide all atoms of built-in type (ex. `Int`) that are not referenced by a relation.
+
+
+```
+directives:
+    - flag: hideDisconnectedBuiltIns
+```
+
 
