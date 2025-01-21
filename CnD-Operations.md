@@ -7,7 +7,7 @@
 ## Relative Positioning
 Cyclic and Orientation constraints are used to specify the relative positioning of diagram elements.
 
-###Cyclic
+### Cyclic
 Cyclic constraints lay out atoms related by a sig field along the perimeter of a notional circle, suggesting they form a shape. If a field doesn’t define a complete cycle, each connected subset is arranged on the circle’s perimeter based on a depth-first exploration of the field. Atoms in the relation can be positioned either clockwise (the default) or counterclockwise.
 
 
