@@ -73,7 +73,7 @@ Directives help set out the [FILL...].
 
 
 
-### Relation to attribute 
+### Attribute
 
 These replace graph edges representing a relation with attribute fields within the source node of the edge. This is analagous to attributes in Sterling themes. In the example below, the relation `id` is shown as an attribute.
 ```
@@ -81,9 +81,22 @@ directives:
     - attribute: {field: id}
 ```
 
+### Icons
 
+These associate specific icons with atoms of a certain `sig` type.
 
-**Color** : Allows specific hex-colors to be associated with `sigs`.
+```
+  - icon:
+      sig: Apple
+      icon:
+        path: 'http://<website>/img/apple.png'
+        height: 70
+        width: 70
+```
+
+### Color
+
+Allows specific hex-colors to be associated with `sigs`.
 
 
 ```
@@ -91,19 +104,15 @@ directives:
     - color:
         sig: Apple
         value: "red"
-
-
 ```
 By default, we assign every `sig` a random color, that is respected by all atoms of that type.
 
-
-- `projections` : These allow projections over atoms of a certain type. This is currently the *only* information hiding aspect of these diagrams.
+### Projection
+These allow projections over atoms of a certain type. This is currently the *only* information hiding aspect of these diagrams.
+In the example below, the sig `Ord` is projected over.
 ```
-    "projections" : [
-        {
-            "sigName": "RCA"
-        }
-    ]
+directives:
+    - projection: {sig: Ord}
 ```
 
 
