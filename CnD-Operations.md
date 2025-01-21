@@ -73,11 +73,12 @@ Directives help set out the [FILL...].
 
 
 
-### Relation to attribute (`attributeFields`)
+### Relation to attribute 
 
-These replace graph edges representing a relation with attribute fields within the source node of the edge. This is analagous to attributes in Sterling themes.
+These replace graph edges representing a relation with attribute fields within the source node of the edge. This is analagous to attributes in Sterling themes. In the example below, the relation `id` is shown as an attribute.
 ```
-Fill example here
+directives:
+    - attribute: {field: id}
 ```
 
 
