@@ -8,7 +8,7 @@
 Cyclic and Orientation constraints are used to specify the relative positioning of diagram elements.
 
 ### Cyclic
-Cyclic constraints lay out atoms related by a sig field along the perimeter of a notional circle, suggesting they form a shape. If a field doesn’t define a complete cycle, each connected subset is arranged on the circle’s perimeter based on a depth-first exploration of the field. Atoms in the relation can be positioned either clockwise (the default) or counterclockwise.
+Cyclic constraints lay out atoms related by a sig field along the perimeter of a notional circle, suggesting they form a shape. If a field doesn’t define a complete cycle, each connected subset is arranged on the circle’s perimeter based on a depth-first exploration of the field. Atoms in the relation can be positioned either `clockwise` (the default) or `counterclockwise`.
 
 
 ```
@@ -29,10 +29,10 @@ The constraint above, turns the first graph into the second.
 ***
 
 
-
-
 ### Orientation
 Orientation constraints specify the placement of atoms in a diagram instance relative to one another. These constraints can be applied between sig types (e.g., all atoms of type A must be to the left of those of type B) or along sig fields (e.g., atoms related by the child field must be placed downward).
+
+Supported directions are: `left`, `right`, `above`, `below`, as well as the aligned variants `directlyLeft`, `directlyRight`, `directlyAbove`, and `directlyBelow`.
 
 ```
 constraints:
@@ -52,8 +52,10 @@ The constraint above, turns the first graph into the second.
 <img alt="cnd" src="https://github.com/user-attachments/assets/c998993f-895f-4279-b4cc-b30810a4b5f7" width="300"/>
 </div>
 
+
+
 ## Grouping Constraints
-Grouping constraints specify that atoms related by a sig field should be grouped together. Groups can be created based on either the range (default) or domain of the sig field. A grouping constraint replaces the individual edges between the group source and target atoms with a single edge, and places grouped atoms within a bounding box. **Groups cannot intersect unless one is entirely subsumed by another.**
+Grouping constraints specify that atoms related by a field should be grouped together. Groups can be created based on either the `range` (default) or `domain` of the field. A grouping constraint replaces the individual edges between the group source and target atoms with a single edge, and places grouped atoms within a bounding box. **Groups cannot intersect unless one is entirely subsumed by another.**
 
 ```
 constraints:
@@ -98,7 +100,7 @@ These associate specific icons with atoms of a certain `sig` type.
 
 ### Color
 
-Allows specific hex-colors to be associated with `sigs`.
+Allows specific hex-colors (or simple color names) to be associated with `sigs`.
 
 
 ```
