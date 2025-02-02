@@ -1,6 +1,14 @@
+Cope and Drag is built on the idea of incrementally refining Forge output.
+This means that the empty CnD specification gives you the default Forge output graph,
+while non-empty specifications modifies this default graph in two ways:
+
+- Via **constraints**, which define rules about the relative positions of diagram elements.
+- Via **directives**, which specify rules about how (and which) diagram elements should be rendered.
+
+Example CnD specifications can be found in the [examples directory](https://github.com/sidprasad/copeanddrag/tree/main/examples). 
+
 
 # Constraints
-
 
 
 
