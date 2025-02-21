@@ -7,6 +7,7 @@ while non-empty specifications modifies this default graph in two ways:
 
 Example CnD specifications can be found in the [examples directory](https://github.com/sidprasad/copeanddrag/tree/main/examples). 
 
+![teaser_new](https://github.com/user-attachments/assets/045dd6f5-1188-42f1-89d0-31041011b50d)
 
 # Constraints
 
