@@ -81,14 +81,11 @@ The constraint above, turns the first graph into the second.
 
 # Directives
 
-Directives help set out the [FILL...].
+Directives are statements on how (and which) elements in the graph should be rendered.
 
+### Attributes
 
-
-
-### Attribute
-
-These replace graph edges representing a relation with attribute fields within the source node of the edge. This is analagous to attributes in Sterling themes. In the example below, the relation `id` is shown as an attribute.
+These replace graph edges representing a relation with attribute fields within the source node of the edge. This is analogous to attributes in Sterling themes. In the example below, the relation `id` is shown as an attribute.
 ```
 directives:
     - attribute: {field: id}
@@ -111,7 +108,6 @@ These associate specific icons with atoms of a certain `sig` type.
 
 Allows specific hex-colors (or simple color names) to be associated with `sigs`.
 
-
 ```
 directives:
     - color:
@@ -121,7 +117,7 @@ directives:
 By default, we assign every `sig` a random color, that is respected by all atoms of that type.
 
 ### Projection
-These allow projections over atoms of a certain type. This is currently the *only* information hiding aspect of these diagrams.
+These allow [projections](https://alloy.readthedocs.io/en/latest/tooling/visualizer.html#projection) over atoms of a certain type. 
 In the example below, the sig `Ord` is projected over.
 ```
 directives:
