@@ -7,7 +7,9 @@ effective diagramming.
 
 ![teaser_new](https://github.com/user-attachments/assets/aaa38336-582e-4dc5-8b9b-7ea8c542f655)
 
+## Get Started
 
+- [See what you can do with CnD](https://github.com/sidprasad/copeanddrag/wiki/CnD-Operations)
 
 ## Technical Documents
 
