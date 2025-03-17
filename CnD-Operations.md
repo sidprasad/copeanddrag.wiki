@@ -61,6 +61,16 @@ The constraint above, turns the first graph into the second.
 <img alt="cnd" src="https://github.com/user-attachments/assets/c998993f-895f-4279-b4cc-b30810a4b5f7" width="300"/>
 </div>
 
+Both orientation and cyclic constraints apply to *all* types by default, but can be refined to apply only to 
+ [`fromSig` , `toSig`]
+
+```
+constraints:
+  - cyclic:
+      field: left
+      direction: clockwise
+      appliesTo: [Lit, Lit]
+```
 
 
 ## Grouping Constraints
