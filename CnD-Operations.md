@@ -69,7 +69,7 @@ constraints:
   - cyclic:
       field: left
       direction: clockwise
-      appliesTo: [Lit, Lit]
+      appliesTo: [fromSig, toSig]
 ```
 
 
