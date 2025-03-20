@@ -5,6 +5,12 @@ The language is based on a small number of orthogonal primitives,
 and is grounded in the cognitive science literature on 
 effective diagramming.
 
+
+### UPDATE
+
+Documentation has moved to https://sidprasad.github.io/copeanddrag/
+
+
 ![teaser_new](https://github.com/user-attachments/assets/aaa38336-582e-4dc5-8b9b-7ea8c542f655)
 
 ## Get Started
