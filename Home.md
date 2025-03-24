@@ -1,9 +1,12 @@
+---
 
-
-** UPDATE:** User documentation has moved to https://sidprasad.github.io/copeanddrag/
+# **CnD documentation has moved to https://sidprasad.github.io/copeanddrag/**
 
 
 ---
+
+# Dev Guide
+
 This wiki serves as a dev guide for users contributing to Cope and Drag.
 - Cope and Drag is built to be easily deployed as an ExpressJs web application.
 
