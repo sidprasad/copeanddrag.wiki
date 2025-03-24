@@ -1,25 +1,33 @@
-Cope and Drag (or `CnD`) is a constraint-based language 
-designed to help users quickly build, modify, and explore
-diagrams based on Alloy and Forge instances.
-The language is based on a small number of orthogonal primitives,
-and is grounded in the cognitive science literature on 
-effective diagramming.
+
+
+** UPDATE:** User documentation has moved to https://sidprasad.github.io/copeanddrag/
 
 
 ---
+This wiki serves as a dev guide for users contributing to Cope and Drag.
+- Cope and Drag is built to be easily deployed as an ExpressJs web application.
 
+#### Prerequisites
 
-### UPDATE
+- Node.js 
+- npm
 
-Documentation has moved to https://sidprasad.github.io/copeanddrag/
+#### Installation
 
----
+1. Clone this repository
+2. Install dependencies: `npm install`
+3. Run in `dev` mode: `npm run dev`. This will make the CnD server available on localhost:3000
+4. Build/ in production mode.
+   1.  `npm run build` This will compile the entire server into the `/dist` folder. This folder is portable and can be copied over to various targets.
+   2.  `npm start` (or `node index dist/index.js`). This makes the CnD server available on localhost:3000
+   
 
-![teaser_new](https://github.com/user-attachments/assets/aaa38336-582e-4dc5-8b9b-7ea8c542f655)
+## Docs
 
-## Get Started
+Docs are built using `mkdocs`, out of the `/docs` folder. They are deployed via GitHub pages, and can be deployed via:
 
-- [See what you can do with CnD](https://github.com/sidprasad/copeanddrag/wiki/CnD-Operations)
+`mkdocs gh-deploy`
+
 
 ## Technical Documents
 
