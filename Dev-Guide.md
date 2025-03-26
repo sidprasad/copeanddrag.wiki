@@ -20,8 +20,3 @@ Cope and Drag is built to be easily deployed as an ExpressJs web application.
 Docs are built using `mkdocs`, out of the `/docs` folder. They are deployed via GitHub pages, and can be deployed via:
 
 `mkdocs gh-deploy`
-
-
-### Technical Documents
-
-- A [2024 preprint on Cope and Drag](https://arxiv.org/html/2412.03310v1)
